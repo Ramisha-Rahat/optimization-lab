@@ -1,0 +1,13 @@
+# Ignore the large data folder
+data/
+
+# Ignore Python's temporary cache folders
+__pycache__/
+*.py[cod]
+
+# Ignore specific large file types
+*.parquet
+*.csv
+
+# Ignore environment/secret files (if you made any)
+.env
