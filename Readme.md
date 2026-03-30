@@ -35,5 +35,4 @@ This project demonstrates advanced PostgreSQL optimization techniques using **3.
 5. Run the ingestion script: `python scripts/load_data.py`.
 
 ---
-*Developed as part of a Database Engineering Lab.*
 
